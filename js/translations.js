@@ -2,108 +2,123 @@
 // index.js le relit directement dans la page, il n'est donc pas répété ici.
 window.CV_TRANSLATIONS = {
   en: {
-    "meta.title": "Resume - GHABI Marwen",
+    "meta.title": "Resume - Marwen Ghabi",
     "meta.description":
-      "Resume of GHABI Marwen, Full Stack Developer & DevOps (Java/Spring Boot, React.js, Azure DevOps).",
+      "Resume of Marwen Ghabi, Software Development &amp; DevOps Engineer: Java, Spring Boot, ReactJS, CI/CD, Docker, Jenkins.",
 
     "nav.about": "Profile",
     "nav.experience": "Experience",
+    "nav.projects": "Projects",
     "nav.education": "Education",
     "nav.skills": "Skills",
     "nav.interests": "Interests",
 
-    "about.role": "Full Stack &amp; DevOps Developer",
+    "about.role": "Software Development &amp; DevOps Engineer",
+    "about.location": "Tunis, Tunisia",
+    "about.stat.years": "years of professional experience",
+    "about.stat.degree": "Master's-level engineering degree in computer science",
+    "about.stat.certs": "certifications (Java, RHCSA)",
     "about.heading": "Profile",
-    "about.stat.years": "years of experience",
-    "about.stat.positions": "professional experiences",
-    "about.stat.degree": "computer engineering degree",
     "about.summary":
-      "Full Stack &amp; DevOps Developer with more than 3 years of experience designing and deploying robust " +
-      "software solutions. Specialized in Java/Spring Boot, React.js and microservice architectures, I work across " +
-      "the whole software lifecycle — from functional analysis to CI/CD deployment. Rigorous, quality-driven and " +
-      "passionate about Cloud and DevOps technologies (Azure, Docker, SonarQube).",
+      "Passionate and ambitious software engineer specializing in application development and DevOps integration. " +
+      "Rigorous, methodical and results-oriented, I have solid experience in designing application architectures, " +
+      "optimizing IT systems and automating CI/CD pipelines. Comfortable working in agile teams, I constantly look " +
+      "for new technical challenges and opportunities to grow my skills on complex projects.",
 
-    "exp.vortex.title": "Full Stack &amp; DevOps Developer",
-    "exp.vortex.company": "Vortex Technologies",
-    "exp.vortex.desc":
-      "- Development and maintenance of internal software.<br>" +
-      "- Improving the security of web applications.<br>" +
-      "- Setting up CI/CD pipelines and managing infrastructure.<br>" +
-      "<strong>Key technologies:</strong> Azure DevOps, SonarQube, Git, Java, Spring Boot, Node.js, APIs, React.js, Agile",
-    "exp.vortex.date": "June 2022 - Present",
+    "exp.discovery.title": "Software Development &amp; DevOps Engineer",
+    "exp.discovery.desc":
+      "<li>Developing internal web applications for ERP systems, integrating data from the QAD information system " +
+      "to optimize business processes.</li>" +
+      "<li>Building and managing CI/CD pipelines to automate deployments and ensure continuous delivery of new " +
+      "releases.</li>" +
+      "<li>Implementing robust data consumption and integration solutions, ensuring application compatibility and " +
+      "performance.</li>",
+    "exp.discovery.date": "May 2024 - Present",
+
+    "exp.dopify.title": "Full Stack Developer",
+    "exp.dopify.place": "· Tunisia",
+    "exp.dopify.desc":
+      "<li>Developing internal software and strengthening the security of websites and applications.</li>" +
+      "<li>Contributing to the development and optimization of a podcasting platform.</li>" +
+      "<li>Integrating an online payment module into a microservices architecture.</li>" +
+      "<li>Setting up and maintaining CI/CD pipelines for several applications.</li>",
+    "exp.dopify.date": "June 2022 - Present",
 
     "exp.iga.title": "Full Stack Developer",
-    "exp.iga.company": "IGA Tunisia",
     "exp.iga.desc":
-      "- Development of internal software for insurance companies.<br>" +
-      "- Optimization of the legacy website and applications.<br>" +
-      "<strong>Keywords:</strong> Azure DevOps, SVN, Git, Java, J2EE, Hibernate, Spring Boot, React.js, SOA",
+      "<li>Developing internal software for insurance companies.</li>" +
+      "<li>Optimizing existing websites and applications, and migrating SOAP web services.</li>" +
+      "<li>Integrating Google Maps for centralized management of portal users' addresses.</li>" +
+      "<li>Developing project-specific libraries and performing advanced SQL query optimization.</li>" +
+      "<li>Adding new features to the document management and contributions modules.</li>",
     "exp.iga.date": "May 2021 - June 2022",
 
-    "exp.profindis.title": "Full Stack Developer Intern",
-    "exp.profindis.company": "Profindis",
+    "exp.internships": "Internships",
+
+    "exp.profindis.title": "Final-year internship – Full Stack Developer",
     "exp.profindis.desc":
-      "Design and development of a contract management web application.<br>" +
-      "<strong>Keywords:</strong> Scrum, React.js, MongoDB, Git, Node.js, Blockchain",
+      "Design and development of a contract management web application (React.js, Node.js, MongoDB, Blockchain, Scrum).",
     "exp.profindis.date": "February 2020 - July 2020",
 
     "exp.latis.title": "Research Intern",
     "exp.latis.company": "LATIS Research Laboratory",
     "exp.latis.desc":
-      "Deployment of an IoT/LoRa platform in a 5G network.<br>" +
-      "- 5G network configuration with the LoRa module (915 MHz) and The Things Network server.<br>" +
-      "- Testing communication between nodes using the LoRaWAN protocol.<br>" +
-      "- Storing all data exchanged between nodes in the Cloud (Docker).<br>" +
-      "<strong>Keywords:</strong> IoT, Raspberry Pi 3, LoRaWAN, Docker (cloud), sensors",
+      "Deployment of an IoT/LoRaWAN platform on a 5G network (Raspberry Pi 3, 915 MHz LoRa module, The Things " +
+      "Network) and storage of the data exchanged between nodes in the cloud using Docker.",
     "exp.latis.date": "March 2019 - February 2020",
 
-    "exp.mws1.title": "Mobile Developer Intern",
-    "exp.mws1.company": "Media Web Services",
-    "exp.mws1.desc":
-      "Development of a mobile blogging application (Blog App).<br>" +
-      "<strong>Technologies and methods:</strong> Android, Firebase, XML, UML, Scrum",
-    "exp.mws1.date": "August 2019",
+    "exp.mws.title": "Web &amp; Mobile Developer Intern",
+    "exp.mws.desc":
+      "Development of a mobile blogging app (Android, Firebase) in 2019, and of social communication web and " +
+      "Android applications (Java, J2EE, JSF, Hibernate, PrimeFaces, MySQL, REST API) during the bachelor's final " +
+      "internship in 2017.",
+    "exp.mws.date": "2017 · 2019",
 
-    "exp.mws2.title": "Web &amp; Mobile Developer Intern",
-    "exp.mws2.company": "Media Web Services",
-    "exp.mws2.desc":
-      "Final-year internship: design and development of social communication web and Android applications.<br>" +
-      "<strong>Technologies and methods:</strong> Java, J2EE, JSF, Hibernate, PrimeFaces, MySQL, Web services, JSON, " +
-      "XML, HTML5, RESTful API, Android, UML",
-    "exp.mws2.date": "February 2017 - April 2017",
+    "proj.carpool.title": "Carpooling mobile app",
+    "proj.carpool.desc": "Design and development of a carpooling application for Android.",
+    "proj.chatbot.title": "Clothing recommendation chatbot",
+    "proj.chatbot.desc": "A sales-oriented conversational agent that recommends outfits.",
+    "proj.edu.title": "School management application",
+    "proj.edu.desc": "Development of a platform for tracking students' progress.",
+    "proj.robot.title": "Remote-controlled mobile robot",
+    "proj.robot.desc": "Design of a robot that runs autonomously or is driven from an Android app over Bluetooth.",
 
-    "exp.telecom.title": "Company Intern",
-    "exp.telecom.company": "Telecom company",
-    "exp.telecom.desc":
-      "Sales internship at a telecom company in Kairouan: presenting offers and selling services.",
-    "exp.telecom.date": "August 2015",
-
-    "edu.sousse.univ": "University of Sousse",
-    "edu.sousse.school": "Higher Institute of Applied Sciences and Technology of Sousse",
-    "edu.sousse.degree": "Engineering degree in Industrial Computer Science",
-    "edu.sousse.date": "September 2017 - July 2020",
-
-    "edu.kairouan.univ": "University of Kairouan",
-    "edu.kairouan.school": "Higher Institute of Computer Science and Management of Kairouan",
-    "edu.master.degree": "Research Master's in Intelligent Information Systems",
-    "edu.master.date": "September 2018 - February 2020",
-    "edu.licence.degree": "Bachelor's degree in Computer Science",
+    "edu.eng.degree": "National Engineering Degree in Computer Science",
+    "edu.eng.school": "Higher Institute of Applied Sciences and Technology of Sousse (ISSATSo)",
+    "edu.eng.place": "Sousse, Tunisia",
+    "edu.eng.date": "July 2017 - July 2020",
+    "edu.master.degree": "Research Master's in Information Systems and Intelligence",
+    "edu.isigk": "Higher Institute of Computer Science and Management of Kairouan (ISIGK)",
+    "edu.kairouan.place": "Kairouan, Tunisia",
+    "edu.master.date": "October 2017 - March 2020",
+    "edu.licence.degree": "Bachelor's Degree in Computer Science",
     "edu.licence.date": "September 2014 - June 2017",
+    "edu.certs": "Certifications",
+    "edu.cert.java": "Java Certification",
+    "edu.cert.rhcsa": "(Red Hat Certified System Administrator)",
 
-    "edu.lycee.school": "Girls' High School of Kairouan",
-    "edu.lycee.degree": "Baccalaureate in Mathematics",
-    "edu.lycee.date": "June 2013",
+    "skills.backend": "Back end",
+    "skills.frontend": "Front end",
+    "skills.data": "Databases",
+    "skills.devops": "DevOps &amp; tools",
+    "skills.workflow": "Ways of working",
+    "skills.w1": "Agile methods (Scrum)",
+    "skills.w2": "Continuous integration and delivery (CI/CD)",
+    "skills.w3": "Microservice architectures and REST APIs",
+    "skills.w4": "Code quality and reviews (SonarQube)",
+    "skills.languages": "Languages",
+    "lang.ar": "Arabic",
+    "lang.fr": "French",
+    "lang.en": "English",
+    "lang.native": "Native language",
+    "lang.pro": "Professional working proficiency",
 
-    "skills.tools": "Programming languages and tools",
-    "skills.workflow": "Workflow",
-    "skills.w1": "Mobile-first, responsive design",
-    "skills.w2": "Cross-browser testing and debugging",
-    "skills.w3": "Cross-functional teams (Agile / Scrum)",
-    "skills.w4": "Continuous integration and delivery (CI/CD)",
-
-    "interests.p1": "Apart from development, I enjoy spending time outdoors and I play football.",
-    "interests.p2":
-      "I also enjoy science-fiction and fantasy films and TV series, and I spend much of my free time keeping up " +
-      "with the latest advances in web development and DevOps."
+    "interests.sport": "Sports (football)",
+    "interests.reading": "Reading",
+    "interests.travel": "Travel",
+    "interests.tech": "Tech watch",
+    "interests.text":
+      "Outside work, I enjoy sports and the outdoors, reading and traveling. I also spend part of my free time " +
+      "keeping up with the latest developments in web development, the cloud and DevOps."
   }
 };

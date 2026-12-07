@@ -98,7 +98,7 @@ section.resume-section > .my-auto {
 
 section.resume-section h2 {
   position: relative;
-  font-size: 2.75rem;
+  font-size: clamp(2rem, 5vw, 2.75rem);
   padding-bottom: 0.75rem;
 }
 
@@ -122,7 +122,7 @@ section.resume-section h2::after {
 .profile-role {
   margin: 0.75rem 0 1.5rem;
   font-family: "Saira Extra Condensed", sans-serif;
-  font-size: 1.75rem;
+  font-size: clamp(1.25rem, 3.5vw, 1.75rem);
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -264,7 +264,11 @@ section.resume-section h2::after {
 }
 
 .resume-item h3 {
-  font-size: 1.6rem;
+  font-size: clamp(1.3rem, 3vw, 1.6rem);
+}
+
+.resume-item h4 {
+  font-size: 1.25rem;
 }
 
 .resume-item .subheading {
@@ -285,6 +289,17 @@ section.resume-section h2::after {
 
 section.resume-section .resume-item .resume-date {
   min-width: 0;
+  flex-shrink: 0;
+}
+
+.resume-item .resume-content {
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  section.resume-section .resume-item .resume-date {
+    padding-left: 1rem;
+  }
 }
 
 .resume-date .text-primary {
@@ -380,10 +395,357 @@ section.resume-section .resume-item .resume-date {
   color: #fff;
 }
 
-/* Sur mobile la barre de navigation est en haut : on place le sélecteur sous elle */
+
+/* ---------- Nouveaux blocs ---------- */
+.place {
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-transform: none;
+}
+
+.resume-list {
+  padding-left: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.resume-list li {
+  margin-bottom: 0.4rem;
+  line-height: 1.7;
+}
+
+.resume-list li::marker {
+  color: var(--accent);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 0.2rem 0.65rem;
+  border: 1px solid rgba(189, 93, 56, 0.25);
+  border-radius: 0.4rem;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.section-subtitle {
+  margin: 2.5rem 0 1.25rem;
+  font-size: 1.5rem;
+}
+
+#experience .resume-item--compact {
+  padding: 1.1rem 1.5rem;
+}
+
+#experience .resume-item--compact p {
+  margin-bottom: 0;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1.25rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  border-top: 3px solid var(--accent);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(43, 47, 51, 0.12);
+}
+
+.project-card__icon {
+  margin-bottom: 0.75rem;
+  font-size: 1.75rem;
+  color: var(--accent);
+}
+
+.project-card h3 {
+  font-size: 1.35rem;
+}
+
+.project-card p {
+  flex-grow: 1;
+  line-height: 1.7;
+}
+
+.cert-list,
+.interest-list,
+.lang-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.cert-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+
+.cert-list li,
+.interest-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.cert-list i,
+.interest-list i {
+  font-size: 1.5rem;
+  color: var(--accent);
+}
+
+.cert-list small {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.skill-group {
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.75rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.skill-group__title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.skill-group__title i {
+  color: var(--accent);
+  font-size: 1.1rem;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 0 2.5rem;
+}
+
+.lang-list li {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lang-level {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.interest-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+/* ---------- Responsive ---------- */
+
+/* Les sections courtes ne prennent plus tout l'écran : seul le profil garde la hauteur pleine */
+@media (min-width: 768px) {
+  section.resume-section {
+    min-height: 0;
+  }
+
+  section#about {
+    min-height: 100vh;
+  }
+}
+
+/* Mobile et tablette : barre en haut, sélecteur de langue logé dans la barre à gauche du menu */
 @media (max-width: 991.98px) {
+  body {
+    padding-top: 56px;
+  }
+
+  section.resume-section {
+    scroll-margin-top: 56px;
+  }
+
   .lang-switch {
-    top: 4.25rem;
+    top: 0.6rem;
+    right: 4.75rem;
+    box-shadow: none;
+  }
+
+  .lang-switch__btn {
+    padding: 0.3rem 0.7rem;
+  }
+
+  #sideNav .navbar-collapse {
+    padding: 0.5rem 0 1rem;
+  }
+
+  #sideNav .navbar-collapse .navbar-nav .nav-item .nav-link {
+    padding: 0.6rem 0.75rem;
+  }
+
+  section.resume-section {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+}
+
+/* Petits téléphones */
+@media (max-width: 575.98px) {
+  section.resume-section {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  #experience .resume-item,
+  #education .resume-item {
+    margin-left: 0.9rem;
+    padding: 1.1rem 1rem;
+  }
+
+  #experience .resume-item::before,
+  #education .resume-item::before {
+    left: -0.9rem;
+  }
+
+  #experience .resume-item::after,
+  #education .resume-item::after {
+    left: calc(-0.9rem - 6px);
+    top: 1.4rem;
+  }
+
+  .profile-contact li {
+    width: 100%;
+    border-radius: 0.75rem;
+  }
+
+  .profile-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-stats li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+  }
+
+  .profile-stats strong {
+    flex-shrink: 0;
+    font-size: 1.9rem;
+  }
+
+  .project-grid,
+  .cert-list,
+  .skill-groups,
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .interest-list {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dev-icons {
+    gap: 0.5rem;
+    font-size: 1.75rem;
+  }
+
+  .dev-icons .list-inline-item {
+    width: 3.4rem;
+    height: 3.4rem;
+  }
+
+  .social-icons a {
+    height: 3rem;
+    width: 3rem;
+    line-height: 3rem;
+    font-size: 1.25rem;
+  }
+
+  .tags li {
+    white-space: normal;
+  }
+}
+
+/* Très petits écrans (320 px) */
+@media (max-width: 359.98px) {
+  .lang-switch {
+    right: 4.25rem;
+  }
+
+  #sideNav .navbar-brand {
+    font-size: 1rem;
+  }
+
+  .interest-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Écrans d'ordinateur peu hauts : la barre latérale défile au lieu de couper le menu */
+@media (min-width: 992px) and (max-height: 760px) {
+  #sideNav {
+    overflow-y: auto;
+  }
+
+  #sideNav .navbar-brand .img-profile {
+    max-width: 7rem;
+    max-height: 7rem;
+  }
+
+  #sideNav .navbar-collapse {
+    padding-top: 0.75rem;
+  }
+
+  #sideNav .navbar-nav .nav-item .nav-link {
+    padding: 0.4rem 1rem;
+  }
+}
+
+/* Grands écrans */
+@media (min-width: 1600px) {
+  section.resume-section {
+    max-width: 80rem;
   }
 }
 
