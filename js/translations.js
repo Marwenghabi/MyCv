@@ -6,15 +6,17 @@ window.CV_TRANSLATIONS = {
     "meta.description":
       "Resume of GHABI Marwen, Full Stack Developer & DevOps (Java/Spring Boot, React.js, Azure DevOps).",
 
-    "nav.about": "Career Objective",
+    "nav.about": "Profile",
     "nav.experience": "Experience",
     "nav.education": "Education",
     "nav.skills": "Skills",
     "nav.interests": "Interests",
 
-    "about.email": "Email",
-    "about.address": "Address",
-    "about.phone": "Phone",
+    "about.role": "Full Stack &amp; DevOps Developer",
+    "about.heading": "Profile",
+    "about.stat.years": "years of experience",
+    "about.stat.positions": "professional experiences",
+    "about.stat.degree": "computer engineering degree",
     "about.summary":
       "Full Stack &amp; DevOps Developer with more than 3 years of experience designing and deploying robust " +
       "software solutions. Specialized in Java/Spring Boot, React.js and microservice architectures, I work across " +

@@ -1,4 +1,346 @@
-/* Sélecteur de langue FR / EN */
+/* Couche de design par-dessus resume.min.css (thème Start Bootstrap). */
+:root {
+  --accent: #bd5d38;
+  --accent-dark: #9a4a2b;
+  --accent-soft: rgba(189, 93, 56, 0.1);
+  --ink: #2b2f33;
+  --muted: #6c757d;
+  --line: #e9ecef;
+  --surface: #ffffff;
+  --page: #f7f5f3;
+  --shadow: 0 6px 24px rgba(43, 47, 51, 0.08);
+}
+
+body {
+  background: var(--page);
+  color: var(--muted);
+}
+
+hr.m-0 {
+  display: none;
+}
+
+/* ---------- Barre latérale ---------- */
+#sideNav.bg-primary {
+  background: linear-gradient(165deg, var(--accent) 0%, var(--accent-dark) 100%) !important;
+  box-shadow: 2px 0 20px rgba(0, 0, 0, 0.12);
+}
+
+#sideNav .navbar-collapse .navbar-nav .nav-item .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+#sideNav .nav-link i {
+  width: 1.1rem;
+  text-align: center;
+  opacity: 0.85;
+}
+
+#sideNav .nav-link:hover,
+#sideNav .nav-link.active {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+.sidebar-name {
+  display: block;
+  font-family: "Saira Extra Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  line-height: 1.1;
+}
+
+.sidebar-role {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (min-width: 992px) {
+  #sideNav .navbar-brand {
+    flex-direction: column;
+    white-space: normal;
+  }
+
+  #sideNav .navbar-brand .img-profile {
+    border: 0.4rem solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+  }
+
+  #sideNav .navbar-collapse {
+    padding: 1.5rem 1.25rem 0;
+  }
+
+  #sideNav .navbar-nav .nav-item .nav-link {
+    justify-content: flex-start;
+    padding: 0.6rem 1rem;
+    margin-bottom: 0.2rem;
+  }
+}
+
+/* ---------- Sections ---------- */
+section.resume-section {
+  max-width: 68rem;
+}
+
+section.resume-section > .my-auto {
+  width: 100%;
+}
+
+section.resume-section h2 {
+  position: relative;
+  font-size: 2.75rem;
+  padding-bottom: 0.75rem;
+}
+
+section.resume-section h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 3.5rem;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
+/* ---------- Profil ---------- */
+#about h1 {
+  font-size: clamp(3rem, 9vw, 6rem);
+  line-height: 1;
+}
+
+.profile-role {
+  margin: 0.75rem 0 1.5rem;
+  font-family: "Saira Extra Condensed", sans-serif;
+  font-size: 1.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+.profile-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0;
+  margin: 0 0 2rem;
+  list-style: none;
+}
+
+.profile-contact li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  max-width: 100%;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.95rem;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.profile-contact i {
+  color: var(--accent);
+}
+
+.profile-contact a {
+  color: inherit;
+}
+
+.profile-contact a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1rem;
+  padding: 0;
+  margin: 0 0 2.5rem;
+  list-style: none;
+}
+
+.profile-stats li {
+  padding: 1.1rem 1.25rem;
+  border-radius: 0.75rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  border-top: 3px solid var(--accent);
+}
+
+.profile-stats strong {
+  display: block;
+  font-family: "Saira Extra Condensed", sans-serif;
+  font-size: 2.25rem;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.profile-stats span {
+  font-size: 0.9rem;
+}
+
+.profile-heading {
+  font-size: 1.75rem !important;
+}
+
+.lead-text {
+  max-width: 60rem;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #555b61;
+}
+
+.social-icons a {
+  box-shadow: var(--shadow);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.social-icons a:hover {
+  transform: translateY(-3px);
+}
+
+/* ---------- Expérience & formation : frise chronologique ---------- */
+#experience .resume-item,
+#education .resume-item {
+  position: relative;
+  margin-bottom: 1.25rem !important;
+  margin-left: 1.25rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: 0.75rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#experience .resume-item:hover,
+#education .resume-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(43, 47, 51, 0.12);
+}
+
+/* trait vertical et pastille de la frise */
+#experience .resume-item::before,
+#education .resume-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: -1.25rem;
+  left: -1.25rem;
+  width: 2px;
+  background: rgba(189, 93, 56, 0.25);
+}
+
+#experience .resume-item:last-child::before,
+#education .resume-item:last-child::before {
+  bottom: 50%;
+}
+
+#experience .resume-item::after,
+#education .resume-item::after {
+  content: "";
+  position: absolute;
+  top: 1.9rem;
+  left: calc(-1.25rem - 6px);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.resume-item h3 {
+  font-size: 1.6rem;
+}
+
+.resume-item .subheading {
+  font-size: 1.15rem;
+}
+
+.subheading.company {
+  color: var(--accent);
+}
+
+.resume-item p {
+  line-height: 1.75;
+}
+
+.resume-item p strong {
+  color: var(--ink);
+}
+
+section.resume-section .resume-item .resume-date {
+  min-width: 0;
+}
+
+.resume-date .text-primary {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 767.98px) {
+  .resume-date {
+    order: -1;
+    margin-bottom: 0.75rem;
+  }
+}
+
+/* ---------- Compétences ---------- */
+.dev-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 2.25rem;
+}
+
+.dev-icons .list-inline-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  margin: 0;
+  border-radius: 0.75rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  color: #495057;
+  cursor: default;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.dev-icons .list-inline-item:hover {
+  transform: translateY(-3px);
+  color: var(--accent);
+}
+
+.fa-ul li {
+  margin-bottom: 0.5rem;
+}
+
+.fa-ul .fa-li {
+  color: var(--accent);
+}
+
+/* ---------- Sélecteur de langue FR / EN ---------- */
 .lang-switch {
   position: fixed;
   top: 1rem;
@@ -25,16 +367,16 @@
 }
 
 .lang-switch__btn:hover {
-  color: #bd5d38;
+  color: var(--accent);
 }
 
 .lang-switch__btn:focus-visible {
-  outline: 2px solid #bd5d38;
+  outline: 2px solid var(--accent);
   outline-offset: -2px;
 }
 
 .lang-switch__btn.is-active {
-  background: #bd5d38;
+  background: var(--accent);
   color: #fff;
 }
 
@@ -45,22 +387,8 @@
   }
 }
 
-/* Nom des entreprises (remplace les styles inline) */
-.subheading.company {
-  color: #bd5d38;
-}
-
-.lead-text {
-  max-width: 60rem;
-  line-height: 1.7;
-}
-
-.dev-icons .list-inline-item {
-  cursor: default;
-}
-
-/* Évite que l'email déborde sur petit écran */
-#about .subheading a,
-#about .subheading h5 {
-  overflow-wrap: anywhere;
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
 }
