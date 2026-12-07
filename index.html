@@ -5,10 +5,11 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
+  <meta name="description" data-i18n-attr="content:meta.description"
+    content="CV de GHABI Marwen, Développeur Full Stack & DevOps (Java/Spring Boot, React.js, Azure DevOps).">
+  <meta name="author" content="GHABI Marwen">
 
-  <title>CV - GHABI Marwen</title>
+  <title data-i18n="meta.title">CV - GHABI Marwen</title>
 
   <!-- Bootstrap core CSS -->
   <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -20,19 +21,22 @@
 
   <!-- Custom styles for this template -->
   <link href="css/resume.min.css" rel="stylesheet">
+  <link href="css/custom.css" rel="stylesheet">
 
 </head>
 
 <body id="page-top">
-  <button>
-    <span id="lang"></span>
-  </button>
+
+  <div class="lang-switch" role="group" aria-label="Langue / Language">
+    <button type="button" class="lang-switch__btn" data-lang="fr" aria-pressed="true">FR</button>
+    <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+  </div>
 
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
     <a class="navbar-brand js-scroll-trigger" href="#page-top">
       <span class="d-block d-lg-none">GHABI Marwen</span>
       <span class="d-none d-lg-block">
-        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/Marwen-Ghabi.jpg" alt="">
+        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/Marwen-Ghabi.jpg" alt="GHABI Marwen">
       </span>
     </a>
     <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
@@ -42,51 +46,50 @@
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav">
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#about">Objectifs Professionnels</a>
+          <a class="nav-link js-scroll-trigger" href="#about" data-i18n="nav.about">Objectifs Professionnels</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
+          <a class="nav-link js-scroll-trigger" href="#experience" data-i18n="nav.experience">Expérience</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#education">FORMATION</a>
+          <a class="nav-link js-scroll-trigger" href="#education" data-i18n="nav.education">Formation</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#skills">COMPÉTENCES</a>
+          <a class="nav-link js-scroll-trigger" href="#skills" data-i18n="nav.skills">Compétences</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#interests">INTÉRÊTS</a>
+          <a class="nav-link js-scroll-trigger" href="#interests" data-i18n="nav.interests">Intérêts</a>
         </li>
-
       </ul>
     </div>
   </nav>
 
   <div class="container-fluid p-0">
 
-    <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about">
+    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="about">
       <div class="my-auto">
 
         <h1 class="mb-0">GHABI
           <span class="text-primary">Marwen</span>
         </h1>
         <div class="subheading mb-5">
-
-          <h3>Full Stack Developer & DevOps</h3>
-          <a href="mailto:marouenghabi.ghabi@gmail.com">EMAIL : marouenghabi.ghabi@gmail.com</a>
-          <h5>Adresse : Route de Sousse Kairouan - Tunis</h5>
-          <h5>Tél : (+216) 99 354 421</h5>
+          <h3>Full Stack Developer &amp; DevOps</h3>
+          <a href="mailto:marouenghabi.ghabi@gmail.com"><span data-i18n="about.email">Email</span> : marouenghabi.ghabi@gmail.com</a>
+          <h5><span data-i18n="about.address">Adresse</span> : Route de Sousse Kairouan - Tunis</h5>
+          <h5><span data-i18n="about.phone">Tél</span> : (+216) 99 354 421</h5>
         </div>
 
-        <p data-i18n-key="descriptioninfo">Développeur Full Stack &amp; DevOps avec plus de 3 ans d'expérience dans la conception et le déploiement de solutions logicielles robustes. Spécialisé en Java/Spring Boot, React.js et architectures microservices, j'interviens sur l'ensemble du cycle de vie logiciel — de l'analyse fonctionnelle au déploiement CI/CD. Rigoureux, orienté qualité et passionné par les technologies Cloud et DevOps (Azure, Docker, SonarQube).</p>
+        <p class="lead-text" data-i18n="about.summary">Développeur Full Stack &amp; DevOps avec plus de 3 ans d'expérience dans la
+          conception et le déploiement de solutions logicielles robustes. Spécialisé en Java/Spring Boot, React.js et
+          architectures microservices, j'interviens sur l'ensemble du cycle de vie logiciel — de l'analyse
+          fonctionnelle au déploiement CI/CD. Rigoureux, orienté qualité et passionné par les technologies Cloud et
+          DevOps (Azure, Docker, SonarQube).</p>
         <div class="social-icons">
-          <a href="https://www.linkedin.com/in/marwen-ghabi">
+          <a href="https://www.linkedin.com/in/marwen-ghabi" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <i class="fab fa-linkedin-in"></i>
           </a>
-          <a href="https://github.com/Marwenghabi">
+          <a href="https://github.com/Marwenghabi" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <i class="fab fa-github"></i>
-
-
-
           </a>
         </div>
       </div>
@@ -96,279 +99,216 @@
 
     <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience">
       <div class="my-auto">
-        <!-- <h2 class="mb-5">Experience</h2> -->
-        <h2 class="mb-5" data-i18n-key="experience">Expérience</h2>
+        <h2 class="mb-5" data-i18n="nav.experience">Expérience</h2>
+
         <div class="resume-item d-flex flex-column flex-md-row mb-5">
           <div class="resume-content mr-auto">
-            <h3 class="mb-0">Développeur Full Stack & DevOps</h3>
-            <div class="subheading mb-4" style=" color: #bd5d38;">Société Vortex Technologies</div>
+            <h3 class="mb-0" data-i18n="exp.vortex.title">Développeur Full Stack &amp; DevOps</h3>
+            <div class="subheading company mb-4" data-i18n="exp.vortex.company">Société Vortex Technologies</div>
             <div class="subheading mb-3">Description</div>
-            <p>- Développement et maintenance de logiciels internes.<br>
+            <p data-i18n="exp.vortex.desc">- Développement et maintenance de logiciels internes.<br>
               - Amélioration de la sécurité des applications web.<br>
               - Mise en place de pipelines CI/CD et gestion de l'infrastructure.<br>
-              <strong>Technologies clés :</strong> DevOps Azure, SonarQube, Git, Java, SpringBoot, NodeJs, APIs,
-              Reactjs, Agile
-            </p>
+              <strong>Technologies clés :</strong> Azure DevOps, SonarQube, Git, Java, Spring Boot, Node.js, APIs,
+              React.js, Agile</p>
           </div>
           <div class="resume-date text-md-right">
-            <span class="text-primary"> Juin 2022 -Aujourd’hui </span>
-          </div>
-        </div>
-        <div class="resume-item d-flex flex-column flex-md-row mb-5">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0">Développeur Full Stack </h3>
-            <div class="subheading mb-4" style=" color: #bd5d38;">Société IGA Tunisie</div>
-            <div class="subheading mb-3">Description</div>
-            <p>-Développer des logiciels internes pour les compagnies d'assurance<br>
-              -Optimiser l'ancien site Web et les applications.<br>
-              - Mots clés : Devops Azure , SVN , Git , Java , J2EE , hibernate , springBoot , Reactjs, SOA ....</p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">Mai 2021 - Juin 2022 </span>
-          </div>
-        </div>
-        <div class="resume-item d-flex flex-column flex-md-row mb-5">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0">Stagiaire de développeur Full Stack</h3>
-            <div class="subheading mb-4" style=" color: #bd5d38;">Société Profindis</div>
-            <div class="subheading mb-3">Description</div>
-            <p>Conception et développement une application web de managements des contrats.<br>
-              Mots clés : Scrum, React.js ,MongoDB, Git, Node.js, blokchain</p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">Fevier 2020 -Juillet 2020 </span>
+            <span class="text-primary" data-i18n="exp.vortex.date">Juin 2022 - Aujourd'hui</span>
           </div>
         </div>
 
         <div class="resume-item d-flex flex-column flex-md-row mb-5">
           <div class="resume-content mr-auto">
-            <h3 class="mb-0">Chercheur stagiaire</h3>
-            <div class="subheading mb-4" style=" color: #bd5d38;">Laboratoire de Recherche LATIS</div>
+            <h3 class="mb-0" data-i18n="exp.iga.title">Développeur Full Stack</h3>
+            <div class="subheading company mb-4" data-i18n="exp.iga.company">Société IGA Tunisie</div>
             <div class="subheading mb-3">Description</div>
-            <p> Déploiement mise en place de plateforme IOT/LoRa dans le réseau 5 G.<br>
-              -Configuration de réseau 5 G en utiliser le module LoRa de fréquence 915 Mhz et serveur the things Network
-              .<br>
-              -Teste les nœuds communique entre eux par protocole de LoRaWAN.<br>
-              -Enregistre tout les données d'échanges entre les nœuds dans Cloud(Docker).<br><br>
-              Mots clés : IOT ,Raspberry pi 3 ,LoRaWAN ,Docker(cloud) ,Capteurs.</p>
+            <p data-i18n="exp.iga.desc">- Développement de logiciels internes pour les compagnies d'assurance.<br>
+              - Optimisation de l'ancien site web et des applications.<br>
+              <strong>Mots clés :</strong> Azure DevOps, SVN, Git, Java, J2EE, Hibernate, Spring Boot, React.js, SOA</p>
           </div>
           <div class="resume-date text-md-right">
-            <span class="text-primary">Mars 2019 - Fevier 2020</span>
+            <span class="text-primary" data-i18n="exp.iga.date">Mai 2021 - Juin 2022</span>
           </div>
         </div>
 
         <div class="resume-item d-flex flex-column flex-md-row mb-5">
           <div class="resume-content mr-auto">
-            <h3 class="mb-0">Stagiaire de développeur mobile</h3>
-            <div class="subheading mb-4" style=" color: #bd5d38;">Société Media Web Services</div>
+            <h3 class="mb-0" data-i18n="exp.profindis.title">Stagiaire développeur Full Stack</h3>
+            <div class="subheading company mb-4" data-i18n="exp.profindis.company">Société Profindis</div>
             <div class="subheading mb-3">Description</div>
-
-            <p>Développement d’une application mobile s'appelle blog app. </p>
-            <p>Les langages de programmation et méthodologies utilisées : Android ,Firebase , XML ,UML, Scrum.</p>
+            <p data-i18n="exp.profindis.desc">Conception et développement d'une application web de gestion des contrats.<br>
+              <strong>Mots clés :</strong> Scrum, React.js, MongoDB, Git, Node.js, Blockchain</p>
           </div>
           <div class="resume-date text-md-right">
-            <span class="text-primary">Aout 2019 </span>
-          </div>
-        </div>
-        <div class="resume-item d-flex flex-column flex-md-row mb-5">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0">Stagiaire de développeur web et mobile</h3>
-            <div class="subheading mb-4" style=" color: #bd5d38;">Société Media Web Services</div>
-            <div class="subheading mb-3">Description</div>
-            <p>Stage de fin d’études :
-              Conception et Développement d'applications web et Android de Communication Sociale.
-              Les langages de programmation et méthodologies utilisées :Java,J2EE, JSF, Hibernate, Primefaces, Mysql,
-              Web services , Json , XMl ,HTML5, RESTful API,Android,UML.
-            </p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">Fevier 2017 - Avril 2017</span>
+            <span class="text-primary" data-i18n="exp.profindis.date">Février 2020 - Juillet 2020</span>
           </div>
         </div>
 
         <div class="resume-item d-flex flex-column flex-md-row mb-5">
           <div class="resume-content mr-auto">
-            <h3 class="mb-0">Stagiaire en entreprise</h3>
-            <div class="subheading mb-4" style=" color: #bd5d38;">Société telecom</div>
+            <h3 class="mb-0" data-i18n="exp.latis.title">Chercheur stagiaire</h3>
+            <div class="subheading company mb-4" data-i18n="exp.latis.company">Laboratoire de recherche LATIS</div>
             <div class="subheading mb-3">Description</div>
-            <p>stage pratique: présente les offres de telecom et vente des services, c'est un stage commerciale au sien
-              à la société telecom a kairouan..</p>
+            <p data-i18n="exp.latis.desc">Déploiement et mise en place d'une plateforme IoT/LoRa dans le réseau 5G.<br>
+              - Configuration du réseau 5G avec le module LoRa (915 MHz) et le serveur The Things Network.<br>
+              - Tests de communication entre les nœuds via le protocole LoRaWAN.<br>
+              - Enregistrement des données échangées entre les nœuds dans le Cloud (Docker).<br>
+              <strong>Mots clés :</strong> IoT, Raspberry Pi 3, LoRaWAN, Docker (cloud), capteurs</p>
           </div>
           <div class="resume-date text-md-right">
-            <span class="text-primary">Aout 2015 </span>
+            <span class="text-primary" data-i18n="exp.latis.date">Mars 2019 - Février 2020</span>
+          </div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0" data-i18n="exp.mws1.title">Stagiaire développeur mobile</h3>
+            <div class="subheading company mb-4" data-i18n="exp.mws1.company">Société Media Web Services</div>
+            <div class="subheading mb-3">Description</div>
+            <p data-i18n="exp.mws1.desc">Développement d'une application mobile de blog (Blog App).<br>
+              <strong>Technologies et méthodologies :</strong> Android, Firebase, XML, UML, Scrum</p>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary" data-i18n="exp.mws1.date">Août 2019</span>
+          </div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0" data-i18n="exp.mws2.title">Stagiaire développeur web et mobile</h3>
+            <div class="subheading company mb-4" data-i18n="exp.mws2.company">Société Media Web Services</div>
+            <div class="subheading mb-3">Description</div>
+            <p data-i18n="exp.mws2.desc">Stage de fin d'études : conception et développement d'applications web et
+              Android de communication sociale.<br>
+              <strong>Technologies et méthodologies :</strong> Java, J2EE, JSF, Hibernate, PrimeFaces, MySQL, Web
+              services, JSON, XML, HTML5, API RESTful, Android, UML</p>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary" data-i18n="exp.mws2.date">Février 2017 - Avril 2017</span>
+          </div>
+        </div>
+
+        <div class="resume-item d-flex flex-column flex-md-row mb-5">
+          <div class="resume-content mr-auto">
+            <h3 class="mb-0" data-i18n="exp.telecom.title">Stagiaire en entreprise</h3>
+            <div class="subheading company mb-4" data-i18n="exp.telecom.company">Société Telecom</div>
+            <div class="subheading mb-3">Description</div>
+            <p data-i18n="exp.telecom.desc">Stage commercial au sein de la société Telecom à Kairouan : présentation des
+              offres et vente des services.</p>
+          </div>
+          <div class="resume-date text-md-right">
+            <span class="text-primary" data-i18n="exp.telecom.date">Août 2015</span>
           </div>
         </div>
       </div>
-
     </section>
 
     <hr class="m-0">
 
     <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="education">
       <div class="my-auto">
-        <h2 class="mb-5">FORMATION</h2>
-        <div class="resume-item d-flex flex-column flex-md-row">
+        <h2 class="mb-5" data-i18n="nav.education">Formation</h2>
+
+        <div class="resume-item d-flex flex-column flex-md-row mb-4">
           <div class="resume-content mr-auto">
-            <h3 class="mb-0">Université de Sousse </h3>
-            <div class="subheading mb-3"> Institut Supérieur des Sciences Appliquées et de Technologie de Sousse</div>
-            <div>Ingénieur en informatique industriel </div>
-            <p> Sousse- Tunisie </p>
+            <h3 class="mb-0" data-i18n="edu.sousse.univ">Université de Sousse</h3>
+            <div class="subheading mb-3" data-i18n="edu.sousse.school">Institut Supérieur des Sciences Appliquées et de Technologie de Sousse</div>
+            <div data-i18n="edu.sousse.degree">Diplôme d'ingénieur en informatique industrielle</div>
+            <p>Sousse - Tunisie</p>
           </div>
           <div class="resume-date text-md-right">
-            <span class="text-primary">Septembre 2017 - Juillet 2020</span>
+            <span class="text-primary" data-i18n="edu.sousse.date">Septembre 2017 - Juillet 2020</span>
           </div>
         </div>
-        <div class="resume-item d-flex flex-column flex-md-row">
+
+        <div class="resume-item d-flex flex-column flex-md-row mb-4">
           <div class="resume-content mr-auto">
-            <h3 class="mb-0">Université de Kairouan </h3>
-            <div class="subheading mb-3"> Institue supérieure de l’informatique et de gestion de Kairouan</div>
-            <div>Master de recherche en système d'information et intelligent </div>
-            <p>Kairouan- Tunisie </p>
+            <h3 class="mb-0" data-i18n="edu.kairouan.univ">Université de Kairouan</h3>
+            <div class="subheading mb-3" data-i18n="edu.kairouan.school">Institut Supérieur d'Informatique et de Gestion de Kairouan</div>
+            <div data-i18n="edu.master.degree">Master de recherche en systèmes d'information intelligents</div>
+            <p>Kairouan - Tunisie</p>
           </div>
           <div class="resume-date text-md-right">
-            <span class="text-primary">Septembre 2018 - Février 2020</span>
+            <span class="text-primary" data-i18n="edu.master.date">Septembre 2018 - Février 2020</span>
           </div>
         </div>
-        <div class="resume-item d-flex flex-column flex-md-row">
+
+        <div class="resume-item d-flex flex-column flex-md-row mb-4">
           <div class="resume-content mr-auto">
-            <h3 class="mb-0">Université de Kairouan </h3>
-            <div class="subheading mb-3"> Institue supérieure de l’informatique et de gestion de Kairouan</div>
-            <div>licence en INFORMATIQUE </div>
-            <p>Kairouan- Tunisie </p>
+            <h3 class="mb-0" data-i18n="edu.kairouan.univ">Université de Kairouan</h3>
+            <div class="subheading mb-3" data-i18n="edu.kairouan.school">Institut Supérieur d'Informatique et de Gestion de Kairouan</div>
+            <div data-i18n="edu.licence.degree">Licence en informatique</div>
+            <p>Kairouan - Tunisie</p>
           </div>
           <div class="resume-date text-md-right">
-            <span class="text-primary">Septembre 2014 - Juin 2017</span>
+            <span class="text-primary" data-i18n="edu.licence.date">Septembre 2014 - Juin 2017</span>
           </div>
         </div>
+
         <div class="resume-item d-flex flex-column flex-md-row mb-5">
           <div class="resume-content mr-auto">
-            <h3 class="mb-0">Lycée djeune fille kairouan</h3>
-            <div class="subheading mb-3">Baccalauréat section Mathématique</div>
-            <div>Kairouan- Tunisie </div>
-
+            <h3 class="mb-0" data-i18n="edu.lycee.school">Lycée des jeunes filles de Kairouan</h3>
+            <div class="subheading mb-3" data-i18n="edu.lycee.degree">Baccalauréat section Mathématiques</div>
+            <div>Kairouan - Tunisie</div>
           </div>
           <div class="resume-date text-md-right">
-            <span class="text-primary">Juin 2013 </span>
+            <span class="text-primary" data-i18n="edu.lycee.date">Juin 2013</span>
           </div>
         </div>
       </div>
     </section>
 
     <hr class="m-0">
+
     <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skills">
       <div class="my-auto">
-        <h2 class="mb-5">COMPÉTENCES</h2>
-        <div class="subheading mb-3">Les langages des programmations et les outils </div>
+        <h2 class="mb-5" data-i18n="nav.skills">Compétences</h2>
+        <div class="subheading mb-3" data-i18n="skills.tools">Langages de programmation et outils</div>
         <ul class="list-inline dev-icons">
-          <li class="list-inline-item">
-            <i class="fab fa-java"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-spring-plain"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-php"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-python"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-node-js"></i>
-          </li>
-
-          <li class="list-inline-item">
-            <i class="fab fa-html5"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-css3-alt"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-react"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-js-square"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-angular"></i>
-          </li>
-
-
-          <li class="list-inline-item">
-            <i class="fab fa-sass"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-mongodb-plain-wordmark"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="devicon-mysql-plain-wordmark"></i>
-          </li>
-
-
-          <li class="list-inline-item">
-            <i class="devicon-microsoftsqlserver-plain-wordmark"></i>
-          </li>
-
-          <li class="list-inline-item">
-            <i class="devicon-azure-plain-wordmark"></i>
-          </li>
-          <li class="list-inline-item">
-            <i class="fab fa-docker"></i>
-          </li>
-
-          <li class="list-inline-item">
-            <i class="fab fa-grunt"></i>
-          </li>
-
-
-          <li class="list-inline-item">
-            <i class="fab fa-npm"></i>
-          </li>
-
-          <li class="list-inline-item">
-            <i class="fab fa-git"></i>
-          </li>
-
-          <li class="list-inline-item">
-            <i class="fab fa-github"></i>
-          </li>
-
-          <li class="list-inline-item">
-            <i class="fab fa-gitlab"></i>
-          </li>
+          <li class="list-inline-item" title="Java"><i class="fab fa-java"></i></li>
+          <li class="list-inline-item" title="Spring"><i class="devicon-spring-plain"></i></li>
+          <li class="list-inline-item" title="PHP"><i class="fab fa-php"></i></li>
+          <li class="list-inline-item" title="Python"><i class="fab fa-python"></i></li>
+          <li class="list-inline-item" title="Node.js"><i class="fab fa-node-js"></i></li>
+          <li class="list-inline-item" title="HTML5"><i class="fab fa-html5"></i></li>
+          <li class="list-inline-item" title="CSS3"><i class="fab fa-css3-alt"></i></li>
+          <li class="list-inline-item" title="React"><i class="fab fa-react"></i></li>
+          <li class="list-inline-item" title="JavaScript"><i class="fab fa-js-square"></i></li>
+          <li class="list-inline-item" title="Angular"><i class="fab fa-angular"></i></li>
+          <li class="list-inline-item" title="Sass"><i class="fab fa-sass"></i></li>
+          <li class="list-inline-item" title="MongoDB"><i class="devicon-mongodb-plain-wordmark"></i></li>
+          <li class="list-inline-item" title="MySQL"><i class="devicon-mysql-plain-wordmark"></i></li>
+          <li class="list-inline-item" title="SQL Server"><i class="devicon-microsoftsqlserver-plain-wordmark"></i></li>
+          <li class="list-inline-item" title="Azure"><i class="devicon-azure-plain-wordmark"></i></li>
+          <li class="list-inline-item" title="Docker"><i class="fab fa-docker"></i></li>
+          <li class="list-inline-item" title="Grunt"><i class="fab fa-grunt"></i></li>
+          <li class="list-inline-item" title="npm"><i class="fab fa-npm"></i></li>
+          <li class="list-inline-item" title="Git"><i class="fab fa-git"></i></li>
+          <li class="list-inline-item" title="GitHub"><i class="fab fa-github"></i></li>
+          <li class="list-inline-item" title="GitLab"><i class="fab fa-gitlab"></i></li>
         </ul>
 
-
-        <div class="subheading mb-3">FLUX DE TRAVAIL</div>
+        <div class="subheading mb-3" data-i18n="skills.workflow">Méthodes de travail</div>
         <ul class="fa-ul mb-0">
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Application-First, Responsive Design
-          </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Test et débogage inter-navigateurs
-          </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            Équipes inter-fonctionnelles
-          </li>
-
+          <li><i class="fa-li fa fa-check"></i><span data-i18n="skills.w1">Approche mobile-first et responsive design</span></li>
+          <li><i class="fa-li fa fa-check"></i><span data-i18n="skills.w2">Tests et débogage multi-navigateurs</span></li>
+          <li><i class="fa-li fa fa-check"></i><span data-i18n="skills.w3">Travail en équipes pluridisciplinaires (Agile / Scrum)</span></li>
+          <li><i class="fa-li fa fa-check"></i><span data-i18n="skills.w4">Intégration et déploiement continus (CI/CD)</span></li>
         </ul>
       </div>
     </section>
+
     <hr class="m-0">
+
     <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="interests">
       <div class="my-auto">
-        <h2 class="mb-5">INTÉRÊTS</h2>
-        <p>En plus d'être développeur Web, j'aime passer la plupart de mon temps à l'extérieur. et je joue au football
-        </p>
-        <p class="mb-0">Lorsque je suis forcé à l'intérieur, je suis un certain nombre de films de genre et d'émissions
-          de télévision de science-fiction et fantastiques, et je passe une grande partie de mon temps libre à explorer
-          les dernières avancées technologiques dans le monde du développement Web front-end..</p>
+        <h2 class="mb-5" data-i18n="nav.interests">Intérêts</h2>
+        <p data-i18n="interests.p1">En dehors du développement, j'aime passer du temps en plein air et je joue au football.</p>
+        <p class="mb-0" data-i18n="interests.p2">J'apprécie aussi les films et séries de science-fiction et fantastiques, et je
+          consacre une grande partie de mon temps libre à suivre les dernières avancées technologiques du développement
+          web et du DevOps.</p>
       </div>
     </section>
-
-
 
   </div>
 
@@ -381,6 +321,7 @@
 
   <!-- Custom scripts for this template -->
   <script src="js/resume.min.js"></script>
+  <script src="js/translations.js"></script>
   <script src="index.js"></script>
 
 </body>
