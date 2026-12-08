@@ -222,36 +222,38 @@ CONTENT = {
 }
 
 CSS = """
-@page { size: A4; margin: 10mm 11mm 9mm 11mm; }
+@page { size: A4; margin: 12mm 13mm 12mm 13mm; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: "Segoe UI", Roboto, Arial, sans-serif; font-size: 8.9pt; line-height: 1.32; color: #2b2f33; }
+body { margin: 0; font-family: "Segoe UI", Roboto, Arial, sans-serif; font-size: 10pt; line-height: 1.4; color: #2b2f33; }
 .accent { color: #bd5d38; }
 header { display: flex; gap: 14px; align-items: center; padding-bottom: 8px; border-bottom: 2.5px solid #bd5d38; }
-header img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 3px solid #f3ddd3; }
+header img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; border: 3px solid #f3ddd3; }
 h1 { margin: 0; font-size: 22pt; letter-spacing: 0.5px; line-height: 1.1; }
 .role { margin: 2px 0 6px; font-size: 11.5pt; font-weight: 700; color: #bd5d38; text-transform: uppercase; letter-spacing: 0.4px; }
-.contact { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 8.8pt; color: #495057; }
-.mobility { margin-top: 4px; display: inline-block; padding: 1px 8px; border-radius: 10px; background: #f6e7e0; color: #9a4a2b; font-weight: 600; font-size: 8.8pt; }
+.contact { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 9.5pt; color: #495057; }
+.mobility { margin-top: 4px; display: inline-block; padding: 1px 8px; border-radius: 10px; background: #f6e7e0; color: #9a4a2b; font-weight: 600; font-size: 9.5pt; }
 .cols { display: grid; grid-template-columns: 1fr 34%; gap: 16px; margin-top: 10px; }
-h2 { margin: 8px 0 4px; padding-bottom: 2px; font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.6px; color: #bd5d38; border-bottom: 1px solid #ecd2c6; }
+h2 { margin: 11px 0 5px; padding-bottom: 2px; font-size: 11.5pt; text-transform: uppercase; letter-spacing: 0.6px; color: #bd5d38; border-bottom: 1px solid #ecd2c6; }
 h2:first-child { margin-top: 0; }
 .profile { margin: 0; text-align: justify; }
-.job { margin-bottom: 5px; break-inside: avoid; }
+.job { margin-bottom: 8px; break-inside: avoid; }
 .job-head { display: flex; justify-content: space-between; gap: 8px; }
-.job-title { font-weight: 700; font-size: 10pt; }
-.date { color: #868e96; font-size: 8.6pt; white-space: nowrap; }
-.company { color: #bd5d38; font-weight: 600; font-size: 9pt; }
+.job-title { font-weight: 700; font-size: 11pt; }
+.date { color: #868e96; font-size: 9.5pt; white-space: nowrap; }
+.company { color: #bd5d38; font-weight: 600; font-size: 10pt; }
 ul { margin: 2px 0 2px; padding-left: 14px; }
 li { margin-bottom: 1px; }
-.tech { font-size: 8.4pt; color: #6c757d; }
+.tech { font-size: 9.5pt; color: #6c757d; }
 .tech b { color: #495057; }
 .small-item { margin-bottom: 4px; break-inside: avoid; }
-.small-item b { font-size: 9pt; }
-.side-block { margin-bottom: 4px; break-inside: avoid; }
-.side-label { font-weight: 700; font-size: 9pt; }
-.side-text { font-size: 8.7pt; color: #495057; }
-.equiv { font-size: 8.4pt; color: #9a4a2b; font-weight: 600; }
-.lang-row { display: flex; justify-content: space-between; font-size: 8.9pt; }
+.small-item b { font-size: 10pt; }
+.side-block { margin-bottom: 6px; break-inside: avoid; }
+.side-label { font-weight: 700; font-size: 10pt; }
+.side-text { font-size: 9.5pt; color: #495057; }
+.equiv { font-size: 9.5pt; color: #9a4a2b; font-weight: 600; }
+.keep { break-inside: avoid; }
+h2 { break-after: avoid; }
+.lang-row { display: flex; justify-content: space-between; gap: 6px; font-size: 9.5pt; }
 """
 
 
@@ -280,7 +282,7 @@ def render(c):
         for d, t, x in c["internships"]
     )
     projects = "".join(
-        f'<div class="small-item"><b>{esc(t)}</b><br><span class="tech">{esc(x)}</span></div>' for t, x in c["projects"]
+        f'<div class="small-item"><b>{esc(t)}</b> <span class="tech">– {esc(x)}</span></div>' for t, x in c["projects"]
     )
     education = "".join(
         f'<div class="side-block"><div class="side-label">{esc(t)}</div>'
@@ -309,12 +311,12 @@ def render(c):
 <h2>{esc(c['h_profile'])}</h2><p class="profile">{esc(c['profile'])}</p>
 <h2>{esc(c['h_exp'])}</h2>{jobs}
 <h2>{esc(c['h_intern'])}</h2>{internships}
+<section class="keep"><h2>{esc(c['h_projects'])}</h2>{projects}</section>
 </main><aside>
 <h2>{esc(c['h_skills'])}</h2>{skills}
 <h2>{esc(c['h_edu'])}</h2>{education}
 <h2>{esc(c['h_certs'])}</h2>{certs}
 <h2>{esc(c['h_lang'])}</h2>{languages}
-<h2>{esc(c['h_projects'])}</h2>{projects}
 <h2>{esc(c['h_interests'])}</h2><div class="side-text">{esc(c['interests'])}</div>
 </aside></div></body></html>"""
 
