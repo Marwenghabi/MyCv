@@ -6,6 +6,8 @@ window.CV_TRANSLATIONS = {
     "meta.description":
       "Resume of Marwen Ghabi, Software Development &amp; DevOps Engineer: Java, Spring Boot, Angular, Kafka, CI/CD, Docker, Kubernetes.",
 
+    "theme.toggle": "Switch theme (light / dark)",
+
     "nav.about": "Profile",
     "nav.experience": "Experience",
     "nav.projects": "Projects",

@@ -23,13 +23,33 @@
   <link href="css/resume.min.css" rel="stylesheet">
   <link href="css/custom.css" rel="stylesheet">
 
+  <!-- Applique le thème avant l'affichage pour éviter un flash de la mauvaise couleur -->
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem("theme"); } catch (e) {}
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+
 </head>
 
 <body id="page-top">
 
-  <div class="lang-switch" role="group" aria-label="Langue / Language">
-    <button type="button" class="lang-switch__btn" data-lang="fr" aria-pressed="true">FR</button>
-    <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+  <div class="top-controls">
+    <button type="button" class="theme-toggle" id="theme-toggle"
+      data-i18n-attr="aria-label:theme.toggle;title:theme.toggle"
+      aria-label="Changer de thème (clair / sombre)" title="Changer de thème (clair / sombre)">
+      <i class="fas fa-moon theme-toggle__dark" aria-hidden="true"></i>
+      <i class="fas fa-sun theme-toggle__light" aria-hidden="true"></i>
+    </button>
+    <div class="lang-switch" role="group" aria-label="Langue / Language">
+      <button type="button" class="lang-switch__btn" data-lang="fr" aria-pressed="true">FR</button>
+      <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
   </div>
 
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
@@ -427,6 +447,7 @@
   <script src="js/translations.js"></script>
   <script src="index.js"></script>
   <script src="js/animations.js"></script>
+  <script src="js/theme.js"></script>
 
 </body>
 
