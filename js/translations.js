@@ -4,9 +4,10 @@ window.CV_TRANSLATIONS = {
   en: {
     "meta.title": "Resume - Marwen Ghabi",
     "meta.description":
-      "Resume of Marwen Ghabi, Software Development &amp; DevOps Engineer: Java, Spring Boot, Angular, Kafka, CI/CD, Docker, Kubernetes.",
+      "Resume of Marwen Ghabi, Software &amp; DevOps Engineer (Java, Spring Boot, Angular, Kafka, Docker, Kubernetes), " +
+      "open to opportunities across Europe.",
 
-    "theme.toggle": "Switch theme (light / dark)",
+    "theme.toggle": "Switch between light and dark theme",
 
     "nav.about": "Profile",
     "nav.experience": "Experience",
@@ -15,86 +16,95 @@ window.CV_TRANSLATIONS = {
     "nav.skills": "Skills",
     "nav.interests": "Interests",
 
-    "about.role": "Software Development &amp; DevOps Engineer",
+    "about.role": "Software &amp; DevOps Engineer",
     "about.location": "Tunis, Tunisia",
+    "about.mobility": "Open to relocation within Europe and to remote work",
     "about.stat.years": "years of professional experience",
-    "about.stat.degree": "Master's-level engineering degree in computer science",
+    "about.stat.degree.value": "EQF 7",
+    "about.stat.degree": "engineering degree, equivalent to a Master's",
     "about.stat.certs": "certifications (Java, RHCSA)",
     "about.heading": "Profile",
-    "about.download": "Download my resume (PDF, in French)",
+    "about.download": "Download my resume (PDF)",
     "about.download.short": "Download resume",
     "about.summary":
-      "Passionate and ambitious software engineer specializing in Java/Spring Boot application development and DevOps " +
-      "integration. Rigorous, methodical and results-oriented, I design microservice architectures, batch processing " +
-      "and asynchronous messaging (Kafka, RabbitMQ), integrate online payment solutions and automate deployments with " +
-      "CI/CD pipelines, Docker and Kubernetes. Comfortable working in agile teams, I constantly look for new technical " +
-      "challenges on complex projects.",
+      "Software engineer specializing in Java/Spring Boot development and DevOps, with over five years of experience " +
+      "building business applications. I design microservice architectures, batch processing and asynchronous " +
+      "messaging (Kafka, RabbitMQ), integrate online payment solutions, and automate deployments with CI/CD " +
+      "pipelines, Docker and Kubernetes. Rigorous, methodical and results-driven, I enjoy working in agile teams " +
+      "and taking on complex technical challenges. I am open to opportunities across Europe (France, Germany, " +
+      "Italy, Belgium and beyond), either through relocation or remote work.",
 
-    "exp.discovery.title": "Software Development &amp; DevOps Engineer",
+    "cv.file": "cv/CV-Marwen-Ghabi-EN.pdf",
+    "cv.filename": "Resume-Marwen-Ghabi-EN.pdf",
+
+    "exp.place.tunis": "· Tunis, Tunisia",
+
+    "exp.discovery.title": "Software &amp; DevOps Engineer",
     "exp.discovery.desc":
-      "<li>Developing internal web applications for ERP systems (Spring Boot, Angular, Bootstrap, PrimeNG), integrating " +
-      "data from the QAD information system to optimize business processes.</li>" +
-      "<li>Designing batch processing with Spring Batch (scheduled jobs) and multithreaded processing to integrate large " +
-      "volumes of data.</li>" +
-      "<li>Asynchronous messaging between services with Apache Kafka, and exposing and consuming REST and SOAP " +
-      "services.</li>" +
-      "<li>Securing applications and APIs with Spring Security (authentication and role management).</li>" +
-      "<li>Building and managing CI/CD pipelines (Git, Jenkins, Nexus) and deploying containerized applications with " +
+      "<li>Develop internal web applications for ERP systems (Spring Boot, Angular, Bootstrap, PrimeNG) and integrate " +
+      "data from the QAD information system to streamline business processes.</li>" +
+      "<li>Design batch processing with Spring Batch (scheduled jobs) and multithreaded processing to integrate " +
+      "large volumes of data.</li>" +
+      "<li>Implement asynchronous messaging between services with Apache Kafka, and expose and consume REST and " +
+      "SOAP services.</li>" +
+      "<li>Secure applications and APIs with Spring Security (authentication and role-based access).</li>" +
+      "<li>Build and maintain CI/CD pipelines (Git, Jenkins, Nexus) and deploy containerized applications with " +
       "Docker and Kubernetes.</li>",
     "exp.discovery.date": "May 2024 - Present",
 
     "exp.dopify.title": "Full Stack Developer",
     "exp.dopify.place": "· Tunisia",
     "exp.dopify.desc":
-      "<li>Integrating the ClickToPay and RunPay online payment modules (electronic payment in Tunisia) into a " +
-      "microservices architecture.</li>" +
-      "<li>Developing microservices in Java 11 and Spring Boot, communicating asynchronously through RabbitMQ.</li>" +
-      "<li>Developing internal software and strengthening the security of websites and applications.</li>" +
-      "<li>Contributing to the development and optimization of a podcasting platform.</li>" +
-      "<li>Setting up and maintaining CI/CD pipelines for several applications.</li>",
+      "<li>Integrate the ClickToPay and RunPay online payment gateways (Tunisian e-payment) into a microservices " +
+      "architecture.</li>" +
+      "<li>Develop Java 11 / Spring Boot microservices that communicate asynchronously through RabbitMQ.</li>" +
+      "<li>Develop internal software and strengthen the security of websites and applications.</li>" +
+      "<li>Contribute to the development and optimization of a podcasting platform.</li>" +
+      "<li>Set up and maintain CI/CD pipelines for several applications.</li>",
     "exp.dopify.date": "June 2022 - Present",
 
     "exp.iga.title": "Full Stack Developer",
     "exp.iga.desc":
-      "<li>Developing internal software for insurance companies.</li>" +
-      "<li>Optimizing existing websites and applications, and migrating SOAP web services.</li>" +
-      "<li>Integrating Google Maps for centralized management of portal users' addresses.</li>" +
-      "<li>Developing project-specific libraries and performing advanced SQL query optimization.</li>" +
-      "<li>Adding new features to the document management and contributions modules.</li>",
+      "<li>Developed internal software for insurance companies.</li>" +
+      "<li>Optimized existing websites and applications, and migrated SOAP web services.</li>" +
+      "<li>Integrated Google Maps to centralize the management of portal users' addresses.</li>" +
+      "<li>Built project-specific libraries and carried out advanced SQL query optimization.</li>" +
+      "<li>Added new features to the document management and contributions modules.</li>",
     "exp.iga.date": "May 2021 - June 2022",
 
     "exp.internships": "Internships",
 
-    "exp.profindis.title": "Final-year internship – Full Stack Developer",
+    "exp.profindis.title": "Final-Year Intern – Full Stack Developer",
     "exp.profindis.desc":
-      "Design and development of a contract management web application (React.js, Node.js, MongoDB, Blockchain, Scrum).",
+      "Designed and developed a contract management web application (React.js, Node.js, MongoDB, Blockchain, Scrum).",
     "exp.profindis.date": "February 2020 - July 2020",
 
     "exp.latis.title": "Research Intern",
     "exp.latis.company": "LATIS Research Laboratory",
     "exp.latis.desc":
-      "Deployment of an IoT/LoRaWAN platform on a 5G network (Raspberry Pi 3, 915 MHz LoRa module, The Things " +
-      "Network) and storage of the data exchanged between nodes in the cloud using Docker.",
+      "Deployed an IoT/LoRaWAN platform on a 5G network (Raspberry Pi 3, 915 MHz LoRa module, The Things Network) " +
+      "and stored the data exchanged between nodes in the cloud using Docker.",
     "exp.latis.date": "March 2019 - February 2020",
 
     "exp.mws.title": "Web &amp; Mobile Developer Intern",
     "exp.mws.desc":
-      "Development of a mobile blogging app (Android, Firebase) in 2019, and of social communication web and " +
-      "Android applications (Java, J2EE, JSF, Hibernate, PrimeFaces, MySQL, REST API) during the bachelor's final " +
-      "internship in 2017.",
+      "Developed a mobile blogging app (Android, Firebase) in 2019, and social networking web and Android " +
+      "applications (Java, J2EE, JSF, Hibernate, PrimeFaces, MySQL, REST API) for my bachelor's final-year project " +
+      "in 2017.",
     "exp.mws.date": "2017 · 2019",
 
     "proj.carpool.title": "Carpooling mobile app",
-    "proj.carpool.desc": "Design and development of a carpooling application for Android.",
-    "proj.chatbot.title": "Clothing recommendation chatbot",
-    "proj.chatbot.desc": "A sales-oriented conversational agent that recommends outfits.",
+    "proj.carpool.desc": "Designed and built a carpooling application for Android.",
+    "proj.chatbot.title": "Outfit recommendation chatbot",
+    "proj.chatbot.desc": "A sales-oriented conversational agent that recommends outfits to customers.",
     "proj.edu.title": "School management application",
-    "proj.edu.desc": "Development of a platform for tracking students' progress.",
+    "proj.edu.desc": "A platform for tracking students' progress.",
     "proj.robot.title": "Remote-controlled mobile robot",
-    "proj.robot.desc": "Design of a robot that runs autonomously or is driven from an Android app over Bluetooth.",
+    "proj.robot.desc": "A robot that runs autonomously or is driven from an Android app over Bluetooth.",
 
     "edu.eng.degree": "National Engineering Degree in Computer Science",
     "edu.eng.school": "Higher Institute of Applied Sciences and Technology of Sousse (ISSATSo)",
+    "edu.eng.equiv": "Master's-level degree – level 7 of the European Qualifications Framework (EQF)",
     "edu.eng.place": "Sousse, Tunisia",
     "edu.eng.date": "July 2017 - July 2020",
     "edu.master.degree": "Research Master's in Information Systems and Intelligence",
@@ -111,26 +121,27 @@ window.CV_TRANSLATIONS = {
     "skills.frontend": "Front end",
     "skills.data": "Databases",
     "skills.devops": "DevOps &amp; tools",
-    "skills.messaging": "Messaging &amp; payment",
+    "skills.messaging": "Messaging &amp; payments",
     "skills.workflow": "Ways of working",
     "skills.w1": "Agile methods (Scrum)",
     "skills.w2": "Continuous integration and delivery (CI/CD)",
     "skills.w3": "Microservice architectures, REST and SOAP APIs",
     "skills.w5": "Batch processing, multithreading and asynchronous messaging",
-    "skills.w4": "Code quality and reviews (SonarQube)",
+    "skills.w4": "Code quality and code reviews (SonarQube)",
     "skills.languages": "Languages",
     "lang.ar": "Arabic",
     "lang.fr": "French",
     "lang.en": "English",
     "lang.native": "Native language",
-    "lang.pro": "Professional working proficiency",
+    "lang.b2": "Upper intermediate",
+    "lang.note": "Levels based on the Common European Framework of Reference for Languages (CEFR).",
 
     "interests.sport": "Sports (football)",
     "interests.reading": "Reading",
     "interests.travel": "Travel",
-    "interests.tech": "Tech watch",
+    "interests.tech": "Keeping up with tech",
     "interests.text":
       "Outside work, I enjoy sports and the outdoors, reading and traveling. I also spend part of my free time " +
-      "keeping up with the latest developments in web development, the cloud and DevOps."
+      "following the latest developments in web development, the cloud and DevOps."
   }
 };

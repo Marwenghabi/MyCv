@@ -907,6 +907,42 @@ section.resume-section .resume-item .resume-date {
   }
 }
 
+/* ---------- Marché européen : mobilité, équivalence, niveaux CECR ---------- */
+.profile-contact__mobility {
+  border-color: var(--tag-border) !important;
+  background: var(--accent-soft) !important;
+  font-weight: 600;
+}
+
+.degree-equiv {
+  display: inline-block;
+  margin: 0.25rem 0 0.5rem;
+  padding: 0.2rem 0.65rem;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-size: 0.9rem;
+}
+
+.cefr {
+  display: inline-block;
+  min-width: 2.2rem;
+  margin-right: 0.35rem;
+  padding: 0.05rem 0.4rem;
+  border-radius: 0.35rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.cefr-note {
+  margin: 0.75rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
 /* ---------- Boutons de téléchargement ---------- */
 .profile-actions {
   display: flex;
