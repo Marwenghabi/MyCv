@@ -84,7 +84,7 @@ CONTENT = {
                 "title": "Développeur Full Stack",
                 "company": "IGA Tunisia",
                 "place": "Tunis, Tunisie",
-                "date": "05/2021 – 06/2022",
+                "date": "05/2021 – 05/2022",
                 "items": [
                     "Logiciels internes pour des compagnies d'assurance ; migration des services web SOAP.",
                     "Intégration de Google Maps pour la gestion centralisée des adresses des utilisateurs du portail.",
@@ -175,7 +175,7 @@ CONTENT = {
                 "title": "Full Stack Developer",
                 "company": "IGA Tunisia",
                 "place": "Tunis, Tunisia",
-                "date": "05/2021 – 06/2022",
+                "date": "05/2021 – 05/2022",
                 "items": [
                     "Developed internal software for insurance companies; migrated SOAP web services.",
                     "Integrated Google Maps to centralize the management of portal users' addresses.",

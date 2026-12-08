@@ -70,7 +70,7 @@ window.CV_TRANSLATIONS = {
       "<li>Integrated Google Maps to centralize the management of portal users' addresses.</li>" +
       "<li>Built project-specific libraries and carried out advanced SQL query optimization.</li>" +
       "<li>Added new features to the document management and contributions modules.</li>",
-    "exp.iga.date": "May 2021 - June 2022",
+    "exp.iga.date": "May 2021 - May 2022",
 
     "exp.internships": "Internships",
 
