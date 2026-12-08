@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" data-i18n-attr="content:meta.description"
-    content="CV de Marwen Ghabi, ingénieur développement logiciel &amp; DevOps : Java, Spring Boot, ReactJS, CI/CD, Docker, Jenkins.">
+    content="CV de Marwen Ghabi, ingénieur développement logiciel &amp; DevOps : Java, Spring Boot, Angular, Kafka, CI/CD, Docker, Kubernetes.">
   <meta name="author" content="Marwen Ghabi">
 
   <title data-i18n="meta.title">CV - Marwen Ghabi</title>
@@ -66,6 +66,9 @@
           <a class="nav-link js-scroll-trigger" href="#interests"><i class="fas fa-heart"></i><span data-i18n="nav.interests">Centres d'intérêt</span></a>
         </li>
       </ul>
+      <a class="sidebar-download" href="cv/CV-Marwen-Ghabi-FR.pdf" download="CV-Marwen-Ghabi.pdf">
+        <i class="fas fa-file-download" aria-hidden="true"></i><span data-i18n="about.download.short">Télécharger le CV</span>
+      </a>
     </div>
   </nav>
 
@@ -102,22 +105,28 @@
 
         <h2 class="profile-heading" data-i18n="about.heading">Profil</h2>
         <p class="lead-text" data-i18n="about.summary">Ingénieur logiciel passionné et ambitieux, spécialisé dans le
-          développement d'applications et l'intégration DevOps. Rigoureux, méthodique et orienté résultats, j'ai une
-          solide expérience dans la mise en place d'architectures applicatives, l'optimisation de systèmes
-          informatiques et l'automatisation de pipelines CI/CD. À l'aise dans le travail en équipe agile, je cherche
-          continuellement à relever de nouveaux défis technologiques et à enrichir mes compétences au contact de
-          projets complexes.</p>
+          développement d'applications Java/Spring Boot et l'intégration DevOps. Rigoureux, méthodique et orienté
+          résultats, je conçois des architectures microservices, des traitements par lots et des échanges
+          asynchrones (Kafka, RabbitMQ), j'intègre des solutions de paiement en ligne et j'automatise les
+          déploiements avec des pipelines CI/CD, Docker et Kubernetes. À l'aise dans le travail en équipe agile,
+          je cherche continuellement à relever de nouveaux défis techniques sur des projets complexes.</p>
 
-        <div class="social-icons">
+        <div class="profile-actions">
+          <a class="btn-download" href="cv/CV-Marwen-Ghabi-FR.pdf" download="CV-Marwen-Ghabi.pdf">
+            <i class="fas fa-file-download" aria-hidden="true"></i>
+            <span data-i18n="about.download">Télécharger mon CV (PDF)</span>
+          </a>
+          <div class="social-icons">
           <a href="https://www.linkedin.com/in/marwen-ghabi" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <i class="fab fa-linkedin-in"></i>
           </a>
           <a href="https://github.com/Marwenghabi" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <i class="fab fa-github"></i>
           </a>
-          <a href="mailto:marouenghabi.ghabi@gmail.com" aria-label="Email">
-            <i class="fas fa-envelope"></i>
-          </a>
+            <a href="mailto:marouenghabi.ghabi@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -132,13 +141,16 @@
             <h3 class="mb-0" data-i18n="exp.discovery.title">Ingénieur développement logiciel &amp; DevOps</h3>
             <div class="subheading company mb-3">Discovery Intech <span class="place">· Ariana, Charguia 2</span></div>
             <ul class="resume-list" data-i18n="exp.discovery.desc">
-              <li>Développement d'applications web internes pour des systèmes ERP, avec intégration des données du système d'information QAD afin d'optimiser les processus métier.</li>
-              <li>Création et gestion de pipelines CI/CD pour automatiser les déploiements et garantir la livraison continue des nouvelles versions.</li>
-              <li>Mise en œuvre de solutions robustes de consommation et d'intégration de données, garantissant la compatibilité et la performance des applications.</li>
+              <li>Développement d'applications web internes pour des systèmes ERP (Spring Boot, Angular, Bootstrap, PrimeNG), avec intégration des données du système d'information QAD afin d'optimiser les processus métier.</li>
+              <li>Conception de traitements par lots avec Spring Batch (jobs planifiés) et de traitements multithreads pour intégrer de gros volumes de données.</li>
+              <li>Échanges asynchrones entre services avec Apache Kafka, et exposition et consommation de services REST et SOAP.</li>
+              <li>Sécurisation des applications et des API avec Spring Security (authentification et gestion des rôles).</li>
+              <li>Création et gestion de pipelines CI/CD (Git, Jenkins, Nexus) et déploiement des applications conteneurisées avec Docker et Kubernetes.</li>
             </ul>
             <ul class="tags">
-              <li>Java</li><li>Spring Boot</li><li>Hibernate</li><li>PostgreSQL</li><li>ReactJS</li><li>AngularJS</li>
-              <li>CI/CD</li><li>Jenkins</li><li>Nexus</li><li>Docker</li><li>Git</li><li>Scrum</li>
+              <li>Java</li><li>Spring Boot</li><li>Spring Batch</li><li>Spring Security</li><li>Kafka</li><li>Multithreading</li>
+              <li>REST API</li><li>SOAP</li><li>Hibernate</li><li>PostgreSQL</li><li>Angular</li><li>Bootstrap</li><li>PrimeNG</li>
+              <li>ReactJS</li><li>Git</li><li>Jenkins</li><li>Nexus</li><li>Docker</li><li>Kubernetes</li><li>Scrum</li>
             </ul>
           </div>
           <div class="resume-date text-md-right">
@@ -151,14 +163,16 @@
             <h3 class="mb-0" data-i18n="exp.dopify.title">Développeur Full Stack</h3>
             <div class="subheading company mb-3">Dopify Software &amp; Technologies <span class="place" data-i18n="exp.dopify.place">· Tunisie</span></div>
             <ul class="resume-list" data-i18n="exp.dopify.desc">
+              <li>Intégration des modules de paiement en ligne ClickToPay et RunPay (paiement électronique en Tunisie) dans une architecture microservices.</li>
+              <li>Développement de microservices en Java 11 et Spring Boot, communiquant de façon asynchrone via RabbitMQ.</li>
               <li>Développement de logiciels internes et renforcement de la sécurité des sites web et des applications.</li>
               <li>Participation au développement et à l'optimisation d'une plateforme de podcasting.</li>
-              <li>Intégration d'un module de paiement en ligne dans une architecture microservices.</li>
               <li>Mise en place et maintenance de pipelines CI/CD pour plusieurs applications.</li>
             </ul>
             <ul class="tags">
-              <li>Java</li><li>Spring Boot</li><li>Hibernate</li><li>Maven</li><li>ReactJS</li><li>REST APIs</li>
-              <li>Azure DevOps</li><li>Jenkins</li><li>SonarQube</li><li>GitLab</li><li>Postman</li><li>Scrum</li>
+              <li>Java 11</li><li>Spring Boot</li><li>Microservices</li><li>RabbitMQ</li><li>ClickToPay</li><li>RunPay</li>
+              <li>Hibernate</li><li>Maven</li><li>REST API</li><li>ReactJS</li><li>Azure DevOps</li><li>Jenkins</li>
+              <li>SonarQube</li><li>GitLab</li><li>Postman</li><li>Scrum</li>
             </ul>
           </div>
           <div class="resume-date text-md-right">
@@ -316,11 +330,11 @@
         <div class="skill-groups">
           <div class="skill-group">
             <h3 class="skill-group__title"><i class="fas fa-server" aria-hidden="true"></i><span data-i18n="skills.backend">Back-end</span></h3>
-            <ul class="tags"><li>Java</li><li>Spring Boot</li><li>J2EE</li><li>Hibernate</li><li>Node.js</li><li>Python</li><li>REST APIs</li><li>SOAP</li></ul>
+            <ul class="tags"><li>Java 11+</li><li>Spring Boot</li><li>Spring Batch</li><li>Spring Security</li><li>J2EE</li><li>Hibernate</li><li>Multithreading</li><li>REST API</li><li>SOAP</li><li>Node.js</li><li>Python</li></ul>
           </div>
           <div class="skill-group">
             <h3 class="skill-group__title"><i class="fas fa-desktop" aria-hidden="true"></i><span data-i18n="skills.frontend">Front-end</span></h3>
-            <ul class="tags"><li>ReactJS</li><li>AngularJS</li><li>TypeScript</li><li>JavaScript</li><li>HTML5 / CSS3</li></ul>
+            <ul class="tags"><li>Angular</li><li>PrimeNG</li><li>Bootstrap</li><li>ReactJS</li><li>TypeScript</li><li>JavaScript</li><li>HTML5 / CSS3</li></ul>
           </div>
           <div class="skill-group">
             <h3 class="skill-group__title"><i class="fas fa-database" aria-hidden="true"></i><span data-i18n="skills.data">Bases de données</span></h3>
@@ -328,7 +342,11 @@
           </div>
           <div class="skill-group">
             <h3 class="skill-group__title"><i class="fas fa-infinity" aria-hidden="true"></i><span data-i18n="skills.devops">DevOps &amp; outils</span></h3>
-            <ul class="tags"><li>Docker</li><li>Jenkins</li><li>GitLab CI/CD</li><li>Azure DevOps</li><li>SonarQube</li><li>Nexus</li><li>Linux</li><li>Git</li><li>SVN</li></ul>
+            <ul class="tags"><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>Nexus</li><li>GitLab CI/CD</li><li>Azure DevOps</li><li>SonarQube</li><li>Linux</li><li>Git</li><li>SVN</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title"><i class="fas fa-exchange-alt" aria-hidden="true"></i><span data-i18n="skills.messaging">Messagerie &amp; paiement</span></h3>
+            <ul class="tags"><li>Apache Kafka</li><li>RabbitMQ</li><li>Microservices</li><li>ClickToPay</li><li>RunPay</li></ul>
           </div>
         </div>
 
@@ -337,6 +355,7 @@
           <li class="list-inline-item" title="Spring"><i class="devicon-spring-plain"></i></li>
           <li class="list-inline-item" title="React"><i class="fab fa-react"></i></li>
           <li class="list-inline-item" title="Angular"><i class="fab fa-angular"></i></li>
+          <li class="list-inline-item" title="Bootstrap"><i class="devicon-bootstrap-plain"></i></li>
           <li class="list-inline-item" title="Node.js"><i class="fab fa-node-js"></i></li>
           <li class="list-inline-item" title="Python"><i class="fab fa-python"></i></li>
           <li class="list-inline-item" title="JavaScript"><i class="fab fa-js-square"></i></li>
@@ -346,6 +365,7 @@
           <li class="list-inline-item" title="MySQL"><i class="devicon-mysql-plain"></i></li>
           <li class="list-inline-item" title="MongoDB"><i class="devicon-mongodb-plain"></i></li>
           <li class="list-inline-item" title="Docker"><i class="fab fa-docker"></i></li>
+          <li class="list-inline-item" title="Kubernetes"><i class="devicon-kubernetes-plain"></i></li>
           <li class="list-inline-item" title="Jenkins"><i class="fab fa-jenkins"></i></li>
           <li class="list-inline-item" title="Azure"><i class="devicon-azure-plain"></i></li>
           <li class="list-inline-item" title="Linux"><i class="fab fa-linux"></i></li>
@@ -360,7 +380,8 @@
             <ul class="fa-ul mb-0">
               <li><i class="fa-li fa fa-check"></i><span data-i18n="skills.w1">Méthodes agiles (Scrum)</span></li>
               <li><i class="fa-li fa fa-check"></i><span data-i18n="skills.w2">Intégration et déploiement continus (CI/CD)</span></li>
-              <li><i class="fa-li fa fa-check"></i><span data-i18n="skills.w3">Architectures microservices et API REST</span></li>
+              <li><i class="fa-li fa fa-check"></i><span data-i18n="skills.w3">Architectures microservices, API REST et SOAP</span></li>
+              <li><i class="fa-li fa fa-check"></i><span data-i18n="skills.w5">Traitements par lots, multithreading et messagerie asynchrone</span></li>
               <li><i class="fa-li fa fa-check"></i><span data-i18n="skills.w4">Qualité du code et revues (SonarQube)</span></li>
             </ul>
           </div>
@@ -405,6 +426,7 @@
   <script src="js/resume.min.js"></script>
   <script src="js/translations.js"></script>
   <script src="index.js"></script>
+  <script src="js/animations.js"></script>
 
 </body>
 

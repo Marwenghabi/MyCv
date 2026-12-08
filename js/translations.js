@@ -4,7 +4,7 @@ window.CV_TRANSLATIONS = {
   en: {
     "meta.title": "Resume - Marwen Ghabi",
     "meta.description":
-      "Resume of Marwen Ghabi, Software Development &amp; DevOps Engineer: Java, Spring Boot, ReactJS, CI/CD, Docker, Jenkins.",
+      "Resume of Marwen Ghabi, Software Development &amp; DevOps Engineer: Java, Spring Boot, Angular, Kafka, CI/CD, Docker, Kubernetes.",
 
     "nav.about": "Profile",
     "nav.experience": "Experience",
@@ -19,28 +19,36 @@ window.CV_TRANSLATIONS = {
     "about.stat.degree": "Master's-level engineering degree in computer science",
     "about.stat.certs": "certifications (Java, RHCSA)",
     "about.heading": "Profile",
+    "about.download": "Download my resume (PDF, in French)",
+    "about.download.short": "Download resume",
     "about.summary":
-      "Passionate and ambitious software engineer specializing in application development and DevOps integration. " +
-      "Rigorous, methodical and results-oriented, I have solid experience in designing application architectures, " +
-      "optimizing IT systems and automating CI/CD pipelines. Comfortable working in agile teams, I constantly look " +
-      "for new technical challenges and opportunities to grow my skills on complex projects.",
+      "Passionate and ambitious software engineer specializing in Java/Spring Boot application development and DevOps " +
+      "integration. Rigorous, methodical and results-oriented, I design microservice architectures, batch processing " +
+      "and asynchronous messaging (Kafka, RabbitMQ), integrate online payment solutions and automate deployments with " +
+      "CI/CD pipelines, Docker and Kubernetes. Comfortable working in agile teams, I constantly look for new technical " +
+      "challenges on complex projects.",
 
     "exp.discovery.title": "Software Development &amp; DevOps Engineer",
     "exp.discovery.desc":
-      "<li>Developing internal web applications for ERP systems, integrating data from the QAD information system " +
-      "to optimize business processes.</li>" +
-      "<li>Building and managing CI/CD pipelines to automate deployments and ensure continuous delivery of new " +
-      "releases.</li>" +
-      "<li>Implementing robust data consumption and integration solutions, ensuring application compatibility and " +
-      "performance.</li>",
+      "<li>Developing internal web applications for ERP systems (Spring Boot, Angular, Bootstrap, PrimeNG), integrating " +
+      "data from the QAD information system to optimize business processes.</li>" +
+      "<li>Designing batch processing with Spring Batch (scheduled jobs) and multithreaded processing to integrate large " +
+      "volumes of data.</li>" +
+      "<li>Asynchronous messaging between services with Apache Kafka, and exposing and consuming REST and SOAP " +
+      "services.</li>" +
+      "<li>Securing applications and APIs with Spring Security (authentication and role management).</li>" +
+      "<li>Building and managing CI/CD pipelines (Git, Jenkins, Nexus) and deploying containerized applications with " +
+      "Docker and Kubernetes.</li>",
     "exp.discovery.date": "May 2024 - Present",
 
     "exp.dopify.title": "Full Stack Developer",
     "exp.dopify.place": "· Tunisia",
     "exp.dopify.desc":
+      "<li>Integrating the ClickToPay and RunPay online payment modules (electronic payment in Tunisia) into a " +
+      "microservices architecture.</li>" +
+      "<li>Developing microservices in Java 11 and Spring Boot, communicating asynchronously through RabbitMQ.</li>" +
       "<li>Developing internal software and strengthening the security of websites and applications.</li>" +
       "<li>Contributing to the development and optimization of a podcasting platform.</li>" +
-      "<li>Integrating an online payment module into a microservices architecture.</li>" +
       "<li>Setting up and maintaining CI/CD pipelines for several applications.</li>",
     "exp.dopify.date": "June 2022 - Present",
 
@@ -101,10 +109,12 @@ window.CV_TRANSLATIONS = {
     "skills.frontend": "Front end",
     "skills.data": "Databases",
     "skills.devops": "DevOps &amp; tools",
+    "skills.messaging": "Messaging &amp; payment",
     "skills.workflow": "Ways of working",
     "skills.w1": "Agile methods (Scrum)",
     "skills.w2": "Continuous integration and delivery (CI/CD)",
-    "skills.w3": "Microservice architectures and REST APIs",
+    "skills.w3": "Microservice architectures, REST and SOAP APIs",
+    "skills.w5": "Batch processing, multithreading and asynchronous messaging",
     "skills.w4": "Code quality and reviews (SonarQube)",
     "skills.languages": "Languages",
     "lang.ar": "Arabic",

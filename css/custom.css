@@ -749,8 +749,189 @@ section.resume-section .resume-item .resume-date {
   }
 }
 
+/* ---------- Boutons de téléchargement ---------- */
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 8px 20px rgba(189, 93, 56, 0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-download:hover,
+.btn-download:focus {
+  color: #fff;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(189, 93, 56, 0.45);
+}
+
+.btn-download:focus-visible {
+  outline: 3px solid rgba(189, 93, 56, 0.4);
+  outline-offset: 3px;
+}
+
+.btn-download i {
+  font-size: 1.15rem;
+}
+
+.sidebar-download {
+  display: none;
+}
+
+@media (min-width: 992px) {
+  .sidebar-download {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 1rem 1.25rem 0;
+    padding: 0.55rem 0.9rem;
+    white-space: nowrap;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: background-color 0.2s, color 0.2s;
+  }
+
+  .sidebar-download:hover,
+  .sidebar-download:focus {
+    background: #fff;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  #sideNav .navbar-collapse {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .btn-download {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ---------- Animations ---------- */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1100;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), #e8a27f);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+/* Entrée du profil au chargement */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+#about h1,
+.profile-role,
+.profile-contact,
+.profile-stats,
+.profile-heading,
+#about .lead-text,
+.profile-actions {
+  animation: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.profile-role { animation-delay: 0.1s; }
+.profile-contact { animation-delay: 0.2s; }
+.profile-stats { animation-delay: 0.3s; }
+.profile-heading { animation-delay: 0.4s; }
+#about .lead-text { animation-delay: 0.45s; }
+.profile-actions { animation-delay: 0.55s; }
+
+#sideNav .img-profile {
+  animation: pop-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Apparition au défilement (classes posées par js/animations.js) */
+.js-anim .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js-anim .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Une fois apparus, les éléments retrouvent leurs propres transitions de survol, sans délai */
+.js-anim .resume-item.reveal.is-visible,
+.js-anim .project-card.reveal.is-visible,
+.js-anim .dev-icons .list-inline-item.reveal.is-visible {
+  transition: opacity 0.6s ease, transform 0.25s ease, box-shadow 0.25s ease, color 0.2s;
+}
+
+/* Pastille de la frise qui pulse sur le poste actuel */
+@keyframes pulse-dot {
+  0% { box-shadow: 0 0 0 0 rgba(189, 93, 56, 0.45); }
+  70% { box-shadow: 0 0 0 10px rgba(189, 93, 56, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(189, 93, 56, 0); }
+}
+
+#experience .resume-item:first-of-type::after {
+  animation: pulse-dot 2s infinite;
+}
+
+.tags li {
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.tags li:hover {
+  background: var(--accent);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
 @media (prefers-reduced-motion: reduce) {
-  * {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
     transition: none !important;
   }
 }
