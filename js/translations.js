@@ -55,13 +55,13 @@ window.CV_TRANSLATIONS = {
     "exp.dopify.title": "Full Stack Developer",
     "exp.dopify.place": "· Tunisia",
     "exp.dopify.desc":
-      "<li>Integrate the ClickToPay and RunPay online payment gateways (Tunisian e-payment) into a microservices " +
+      "<li>Integrated the ClickToPay and RunPay online payment gateways (Tunisian e-payment) into a microservices " +
       "architecture.</li>" +
-      "<li>Develop Java 11 / Spring Boot microservices that communicate asynchronously through RabbitMQ.</li>" +
-      "<li>Develop internal software and strengthen the security of websites and applications.</li>" +
-      "<li>Contribute to the development and optimization of a podcasting platform.</li>" +
-      "<li>Set up and maintain CI/CD pipelines for several applications.</li>",
-    "exp.dopify.date": "June 2022 - Present",
+      "<li>Developed Java 11 / Spring Boot microservices that communicate asynchronously through RabbitMQ.</li>" +
+      "<li>Developed internal software and strengthened the security of websites and applications.</li>" +
+      "<li>Contributed to the development and optimization of a podcasting platform.</li>" +
+      "<li>Set up and maintained CI/CD pipelines for several applications.</li>",
+    "exp.dopify.date": "May 2022 - May 2024",
 
     "exp.iga.title": "Full Stack Developer",
     "exp.iga.desc":
@@ -115,7 +115,8 @@ window.CV_TRANSLATIONS = {
     "edu.licence.date": "September 2014 - June 2017",
     "edu.certs": "Certifications",
     "edu.cert.java": "Java Certification",
-    "edu.cert.rhcsa": "(Red Hat Certified System Administrator)",
+    "edu.cert.java.date": "Obtained in 2019",
+    "edu.cert.rhcsa": "Red Hat Certified System Administrator · January 2023",
 
     "skills.backend": "Back end",
     "skills.frontend": "Front end",
