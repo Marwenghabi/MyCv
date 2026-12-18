@@ -52,7 +52,7 @@ window.CV_TRANSLATIONS = {
       "<li>Developing internal software and strengthening the security of websites and applications.</li>" +
       "<li>Contributing to the development and optimization of a podcasting platform.</li>" +
       "<li>Setting up and maintaining CI/CD pipelines for several applications.</li>",
-    "exp.dopify.date": "June 2022 - Present",
+    "exp.dopify.date": "May 2022 - May 2024",
 
     "exp.iga.title": "Full Stack Developer",
     "exp.iga.desc":
@@ -61,7 +61,7 @@ window.CV_TRANSLATIONS = {
       "<li>Integrating Google Maps for centralized management of portal users' addresses.</li>" +
       "<li>Developing project-specific libraries and performing advanced SQL query optimization.</li>" +
       "<li>Adding new features to the document management and contributions modules.</li>",
-    "exp.iga.date": "May 2021 - June 2022",
+    "exp.iga.date": "May 2021 - May 2022",
 
     "exp.internships": "Internships",
 
